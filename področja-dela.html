@@ -1,249 +1,124 @@
-<!DOCTYPE html>
-<html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <link rel="stylesheet" href="src/področja.css" />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Dosis:wght@200..800&display=swap"
-      rel="stylesheet"
-    />
-    <link
-      rel="stylesheet"
-      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"
-    />
-    <link
-      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
-      rel="stylesheet"
-      integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH"
-      crossorigin="anonymous"
-    />
+<!doctype html>
+<html lang="sl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Področja psihološkega svetovanja in psihoterapije pri Psiholistici v Novem mestu in online.">
+<title>Področja dela | Psiholistica</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+<link rel="stylesheet" href="src/style.css">
+<style>
+.areas-hero{position:relative;overflow:hidden;padding:105px 0 90px;background:linear-gradient(135deg,#f8f3ef,#f1e7e2 58%,#eadbd7)}
+.areas-hero:before,.areas-hero:after{content:"";position:absolute;border-radius:50%;pointer-events:none;background:rgba(175,84,167,.07)}
+.areas-hero:before{width:390px;height:390px;right:-110px;top:-150px}.areas-hero:after{width:230px;height:230px;left:-90px;bottom:-130px}
+.areas-hero .container{position:relative;z-index:1}
+.areas-hero .eyebrow,.areas-section .eyebrow,.support-section .eyebrow{color:#9a6b91;font-size:.78rem;letter-spacing:.16em;font-weight:700;text-transform:uppercase;margin-bottom:18px}
+.areas-hero h1{color:#352e32;font:500 clamp(2.5rem,5vw,4.5rem)/1.12 "Playfair Display",serif;max-width:850px;margin:0 0 24px}
+.areas-hero h1 em{color:#a66b98;font-weight:400}.areas-hero .lead-copy{color:#62585c;font:400 1.12rem/1.85 "DM Sans",sans-serif;max-width:760px;margin:0}
+.areas-section{padding:88px 0 96px;background:#fffdfb}.areas-intro{max-width:760px;margin:0 auto 48px;text-align:center}
+.areas-intro h2,.support-section h2{color:#352e32;font:500 clamp(2rem,3vw,2.8rem)/1.2 "Playfair Display",serif;margin-bottom:18px}
+.areas-intro p{color:#71666a;font:400 1rem/1.8 "DM Sans",sans-serif}
+.area-card{height:100%;padding:30px 28px 32px;border:1px solid #eee3df;border-radius:18px;background:#fff;box-shadow:0 12px 35px rgba(64,43,52,.045);transition:transform .2s,box-shadow .2s}
+.area-card:hover{transform:translateY(-4px);box-shadow:0 18px 40px rgba(64,43,52,.09)}
+.area-icon{display:inline-flex;align-items:center;justify-content:center;width:48px;height:48px;border-radius:15px;margin-bottom:20px;color:#9d668f;background:#f5eaf1;font-size:1.3rem}
+.area-card h3{color:#3a3036;font:500 1.35rem/1.3 "Playfair Display",serif;margin:0 0 12px}
+.area-card p{color:#71666a;font:400 .95rem/1.75 "DM Sans",sans-serif;margin:0}
+.audience-band{margin-top:58px;padding:34px 38px;border-radius:18px;background:#f6efeb;display:flex;align-items:center;gap:22px}
+.band-icon{flex:0 0 54px;height:54px;display:grid;place-items:center;border-radius:50%;background:#ead9e6;color:#95618b;font-size:1.35rem}
+.audience-band h3{color:#3a3036;font:500 1.25rem "Playfair Display",serif;margin:0 0 7px}.audience-band p{color:#71666a;margin:0;font:.95rem/1.7 "DM Sans",sans-serif}
+.approach-section{padding:78px 0;background:#f5efeb}.approach-box{max-width:900px;margin:auto;text-align:center;padding:0 18px}
+.approach-box h2{color:#352e32;font:500 clamp(2rem,3vw,2.8rem)/1.2 "Playfair Display",serif;margin-bottom:20px}
+.approach-box p{color:#6f6368;font:1rem/1.85 "DM Sans",sans-serif}.approach-quote{margin:30px auto 0;max-width:680px;color:#94658b;font:italic 1.3rem/1.6 "Playfair Display",serif}
+.support-section{padding:82px 0;background:#fffdfb}.support-panel{background:#f7f1ed;border:1px solid #eee2dc;border-radius:18px;padding:34px 36px;height:100%}
+.support-panel h3{color:#3a3036;font:500 1.25rem "Playfair Display",serif;margin-bottom:16px}.support-panel ul{list-style:none;padding:0;margin:0}
+.support-panel li{color:#71666a;font:.92rem/1.65 "DM Sans",sans-serif;margin-bottom:12px}.support-panel li:last-child{margin-bottom:0}
+.support-panel i{color:#a66b98;margin-right:8px}.areas-cta{padding:72px 0;background:#9f718f;color:#fff}
+.areas-cta .cta-inner{display:flex;align-items:center;justify-content:space-between;gap:30px}
+.areas-cta .eyebrow{color:#f0dce9;font-size:.78rem;letter-spacing:.15em;font-weight:700}
+.areas-cta h2{color:#fff;font:500 clamp(1.8rem,3vw,2.6rem)/1.2 "Playfair Display",serif;max-width:680px;margin:10px 0}
+.areas-cta p{color:#f8edf4;margin:0;font:.98rem/1.7 "DM Sans",sans-serif}
+@media(max-width:767px){.areas-hero{padding:75px 0 65px}.areas-section{padding:65px 0}.area-card{padding:25px 23px}.audience-band{padding:26px 22px;align-items:flex-start}.areas-cta .cta-inner{align-items:flex-start;flex-direction:column}.support-panel{padding:27px 24px}}
+</style>
+</head>
+<body>
+<div class="topline"><div class="container top-line-inner">
+<span><i class="bi bi-geo-alt"></i> Novo mesto in online</span>
+<a href="mailto:psiholistica.info@gmail.com"><i class="bi bi-envelope"></i> psiholistica.info@gmail.com</a>
+</div></div>
+<header class="site-header"><nav class="navbar navbar-expand-lg"><div class="container nav-wrap">
+<a class="navbar-brand" href="index.html"><img src="img/logo.png" alt="Psiholistica" class="brand-logo"></a>
+<button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Odpri navigacijo"><span class="navbar-toggler-icon"></span></button>
+<div class="collapse navbar-collapse" id="mainNav"><ul class="navbar-nav ms-auto align-items-lg-center">
+<li class="nav-item"><a class="nav-link" href="index.html">Domov</a></li>
+<li class="nav-item"><a class="nav-link" href="o-nama.html">O nas</a></li>
+<li class="nav-item"><a class="nav-link active" href="področja-dela.html">Področja dela</a></li>
+<li class="nav-item"><a class="nav-link" href="cenik.html">Cenik</a></li>
+<li class="nav-item nav-contact"><a class="btn btn-rose" href="mailto:psiholistica.info@gmail.com">Stopi v stik <i class="bi bi-arrow-up-right"></i></a></li>
+</ul></div></div></nav></header>
 
-    <title>Področja dela | Psihlostica</title>
-  </head>
-  <body>
-    <header>
-      <div class="fixed-header">
-        <span class="bi bi-geo-alt-fill"> Novo mesto & Online</span>
-        <span class="bi bi-envelope-at-fill"
-          ><a href="mailto:psiholistica.info@gmail.com">
-            psiholistica.info@gmail.com</a
-          ></span
-        >
-      </div>
-      <div class="menu">
-        <img
-          src="img/logo.png"
-          alt="psiholistica logo"
-          id="logo"
-          width="200px"
-        />
+<main>
+<section class="areas-hero"><div class="container">
+<p class="eyebrow">PROSTOR ZA RAZISKOVANJE</p>
+<h1>Vsaka življenjska zgodba je drugačna. <em>Tudi tvoja.</em></h1>
+<p class="lead-copy">Včasih se znajdemo pred izzivi, ki jih težko razrešujemo sami. Pogovor in terapevtski odnos lahko ponudita prostor, v katerem se ustavimo, bolje razumemo svoje doživljanje ter poiščemo smer, ki je za nas smiselna.</p>
+</div></section>
 
-        <nav class="navbar navbar-expand-lg bg-body-tertiary" id="navbar">
-          <div class="container-fluid">
-            <button
-              class="navbar-toggler"
-              type="button"
-              data-bs-toggle="collapse"
-              data-bs-target="#navbarNav"
-              aria-controls="navbarNav"
-              aria-expanded="false"
-              aria-label="Toggle navigation"
-            >
-              <span class="bi bi-list" id="toggler-icon"></span>
-            </button>
-            <div class="collapse navbar-collapse" id="navbarNav">
-              <ul class="navbar-nav">
-                <li class="nav-item">
-                  <a class="nav-link" aria-current="page" href="/index.html"
-                    >Domov</a
-                  >
-                </li>
-                <li class="nav-item">
-                  <a class="nav-link" href="o-nas.html">O nas</a>
-                </li>
-                <li class="nav-item active">
-                  <a class="nav-link" href="področja-dela.html"
-                    >Področja dela</a
-                  >
-                </li>
-                <li class="nav-item">
-                  <a class="nav-link" href="cenik.html">Cenik</a>
-                </li>
-                <li class="nav-item">
-                  <a class="nav-link" href="blog-in-progress.html">Blog</a>
-                </li>
-              </ul>
-            </div>
-          </div>
-        </nav>
-      </div>
-    </header>
-    <div class="vizija">
-      <h1><strong>Vizija Psiholistice</strong></h1>
-      <p>
-        Vizija Psiholistice je vezana na razvoj posameznika in njegovih
-        potenicalov, krepitev odnosov v ožjem in širšem socialnem prostoru ter
-        posledično prispevanje k bolj prijazni, a hkrati močni družbeni sredini.
-        Pri Psiholistici klienta poimenujemo sopotnik, saj skupaj potujemo skozi
-        določeno obdobje in skupaj raziskujemo kaj se dogaja na njegovem
-        potovanju, ob katere čeri je zadel ter skupaj raziskujemo v katero smer
-        bi bilo najbolj smiselno usmeriti njegovo plovilo. Tisto, na kar kot
-        terapevta stvaviva, je odnos. Vedno znova vzpostavljava prostor
-        zaupanja, prostor, kjer se sopotnik lahko izrazi na način, ki ga tisti
-        hip potrebuje. Zavedava se, da vsako človeško bitje v sebi nosi vse
-        potenciale in osebne moči, potrebuje pa nekaj spodbud, skupnega
-        raziskovanja, usmerjanja, osvetlitve izziva, s katerim se sooča ter
-        nekoga, da verjame vanj. Bistvo terapije je v krepitvi moči, vzbujanju
-        upanja ter krepitvi odpornosti, manj fokusa pa je usmerjenega v same
-        patologije.
-      </p>
-    </div>
-    <div class="podrocja">
-      <h2>Področja dela</h2>
-      <p>
-        V svoji praksi izvajamo tako indivudialno, kot tudi partnersko terapijo
-        za odrasle, mladostnike in otroke. Pri tem izhajamo iz osnovnih načel in
-        predpostavk humanistično - eksistencialne psihoterapije, ki poudarja
-        svobodo klienta ter prevzemanje odgovornosti za svojo izbiro.
-        <strong>
-          Terapijo nudimo klientom, ki se soočajo z različnimi življenjskimi
-          izzivi kot so:</strong
-        >
-      </p>
-      <div class="list">
-        <ul>
-          <li><i class="bi bi-check2-square"></i>iskanje smisla</li>
-          <li><i class="bi bi-check2-square"></i>depresija</li>
-          <li><i class="bi bi-check2-square"></i>odvisnost</li>
-          <li><i class="bi bi-check2-square"></i>anksioznost</li>
-          <li><i class="bi bi-check2-square"></i>travme</li>
-          <li><i class="bi bi-check2-square"></i>odnosi</li>
-          <li><i class="bi bi-check2-square"></i>vzgoja</li>
-          <li><i class="bi bi-check2-square"></i>stres</li>
-          <li><i class="bi bi-check2-square"></i>nemotiviranost</li>
-        </ul>
-        <img class="rounded float-end" src="img/ok.jpg" />
-      </div>
-    </div>
-    <div class="container">
-      <div class="pomoc row">
-        <h2 class="mb-5">
-          Če je stiska prehuda, lahko ustrezno pomoč poiščete:
-        </h2>
+<section class="areas-section"><div class="container">
+<div class="areas-intro"><p class="eyebrow">KAKO TI LAHKO STOJIMO OB STRANI</p>
+<h2>Področja, na katerih lahko skupaj raziskujemo.</h2>
+<p>Pri nas izvajamo individualno in partnersko terapijo. V ospredju ni zgolj težava, s katero prihajaš, temveč ti kot celostna oseba, tvoje izkušnje, odnosi, vrednote in potenciali.</p></div>
+<div class="row g-4">
+<div class="col-md-6 col-lg-4"><article class="area-card"><span class="area-icon"><i class="bi bi-compass"></i></span><h3>Iskanje smisla</h3><p>Občutek praznine, izguba smeri ali vprašanja o smislu lahko odprejo prostor za raziskovanje tega, kaj ti je zares pomembno in kam želiš usmeriti svoje življenje.</p></article></div>
+<div class="col-md-6 col-lg-4"><article class="area-card"><span class="area-icon"><i class="bi bi-cloud-rain"></i></span><h3>Depresija</h3><p>Obdobja žalosti, brezvoljnosti, pomanjkanja energije ali občutka, da se je vse ustavilo, so lahko zelo obremenjujoča. V varnem odnosu lahko raziskujemo tvoje doživljanje in možnosti za naprej.</p></article></div>
+<div class="col-md-6 col-lg-4"><article class="area-card"><span class="area-icon"><i class="bi bi-arrow-repeat"></i></span><h3>Odvisnosti</h3><p>Ko določeno vedenje ali snov začne prevzemati vedno več prostora v življenju, je pomembno razumeti, kaj se skriva v ozadju in poiskati podporo pri spreminjanju ustaljenih vzorcev.</p></article></div>
+<div class="col-md-6 col-lg-4"><article class="area-card"><span class="area-icon"><i class="bi bi-wind"></i></span><h3>Anksioznost in strahovi</h3><p>Tesnoba, pretirana zaskrbljenost, notranji nemir ali strahovi lahko vplivajo na vsakdan in odnose. Skupaj lahko raziskujemo njihovo ozadje in načine, kako se z njimi lažje soočati.</p></article></div>
+<div class="col-md-6 col-lg-4"><article class="area-card"><span class="area-icon"><i class="bi bi-heart-pulse"></i></span><h3>Travmatične izkušnje</h3><p>Težke ali pretresljive izkušnje lahko pustijo posledice tudi dolgo po tem, ko so se zgodile. Pomembna sta občutek varnosti in tempo, ki spoštuje tvoje meje.</p></article></div>
+<div class="col-md-6 col-lg-4"><article class="area-card"><span class="area-icon"><i class="bi bi-people"></i></span><h3>Partnerski in drugi odnosi</h3><p>Nesoglasja, ponavljajoči se konflikti, oddaljenost ali težave v komunikaciji lahko vplivajo na občutek povezanosti. Terapija je lahko prostor za boljše razumevanje sebe in odnosa.</p></article></div>
+<div class="col-md-6 col-lg-4"><article class="area-card"><span class="area-icon"><i class="bi bi-house-heart"></i></span><h3>Starševstvo in vzgoja</h3><p>Starševstvo prinaša številna vprašanja in izzive. Pogovor lahko pomaga pri razumevanju otrokovih potreb, lastnih odzivov ter odnosov znotraj družine.</p></article></div>
+<div class="col-md-6 col-lg-4"><article class="area-card"><span class="area-icon"><i class="bi bi-lightning-charge"></i></span><h3>Stres in preobremenjenost</h3><p>Dolgotrajne obremenitve, občutek, da moraš ves čas zdržati, in težave pri umirjanju lahko vplivajo na počutje. Skupaj lahko prepoznavamo vire stresa in tvoje možnosti za ravnovesje.</p></article></div>
+<div class="col-md-6 col-lg-4"><article class="area-card"><span class="area-icon"><i class="bi bi-flower1"></i></span><h3>Nemotiviranost in osebni izzivi</h3><p>Ko zmanjka motivacije, se težko premaknemo naprej ali se vedno znova znajdemo v podobnih situacijah, lahko skupaj raziskujemo, kaj nas ustavlja in kaj nam pomaga narediti naslednji korak.</p></article></div>
+</div>
+<div class="audience-band"><span class="band-icon"><i class="bi bi-person-hearts"></i></span><div><h3>Individualna in partnerska terapija</h3><p>V Psiholistici izvajamo individualno in partnersko terapijo za odrasle, mladostnike in otroke. Ustrezna oblika podpore je odvisna od posameznika, njegovih potreb in okoliščin.</p></div></div>
+</div></section>
 
-        <ul class="col-md-4">
-          <li><i class="bi bi-asterisk"></i>Pri osebnem zdravniku</li>
-          <li>
-            Ljubljana:<strong>Urgentna psihiatrična ambulanta </strong>
-            (vsak dan med 8.15 in 14.45 uro), Njegoševa 4, tel.št.:( 01 475 06
-            85)
-          </li>
-          <li>
-            <i class="bi bi-asterisk"></i> Ljubljana:
-            <strong> Dežurna psihiatrična služba</strong> – Center za mentalno
-            zdravje (v popoldanskem in nočnem času), Grablovičeva ulica 44a,
-            tel.št.: 01 587 49 00
-          </li>
-          <li>
-            <i class="bi bi-asterisk"></i>
-            Ljubljana:
-            <strong>za otroke do 15. leta na Pediatrični kliniki </strong> UKC
-            Ljubljana, Bohoričeva ulica 20, ob delovnih dneh od 8.00 do 14.30,
-            tel.št.: 01 522 37 00
-          </li>
-          <li>
-            <i class="bi bi-asterisk"></i>
-            Ljubljana:
-            <strong
-              >za mladostnike do 19. leta na Univerzitetni psihiatrični
-              kliniki</strong
-            >
-            Grablovičeva ulica 44b, ob delovnih dneh od 8.00 do 14.30
-          </li>
-        </ul>
+<section class="approach-section"><div class="container"><div class="approach-box">
+<p class="eyebrow">NAŠ PRISTOP</p><h2>V ospredju je odnos in človek, ne zgolj težava.</h2>
+<p>Pri Psiholistici izhajamo iz osnovnih načel humanistično-eksistencialne psihoterapije, ki poudarja človekovo svobodo, osebno odgovornost in možnost izbire. Klienta razumemo kot sopotnika: skupaj raziskujemo njegovo življenjsko pot, izzive, ob katerih se je ustavil, ter smeri, v katere želi nadaljevati.</p>
+<p>Verjamemo, da vsak posameznik v sebi nosi potenciale in osebne moči. Terapevtski odnos zato gradimo na zaupanju, spoštovanju in prostoru, v katerem se lahko izraziš v svojem tempu.</p>
+<div class="approach-quote">»Bistvo terapije je v krepitvi moči in psihološke odpornosti ter vzbujanju upanja.«</div>
+</div></div></section>
 
-        <ul class="col-md-4">
-          <h3>Telefonske številke za pomoč v stiski</h3>
-          <li>
-            <i class="bi bi-telephone-fill"></i> Klic v duševni stiski
-            <strong>01 520 99 00</strong>
-            (vsak dan med 19. in 7. uro zjutraj)
-          </li>
-          <li>
-            <i class="bi bi-telephone-fill"></i>
-            Zaupna telefona Samarijan in Sopotnik
-            <strong>116 123</strong> (24ur/ dan, vsak dan)
-          </li>
-          <li>
-            <i class="bi bi-telephone-fill"></i> TOM telefon za otroke in
-            mladostnike <strong>116 111</strong> (vsak dan med 12. in 20. uro).
-          </li>
-        </ul>
+<section class="support-section"><div class="container">
+<div class="areas-intro"><p class="eyebrow">KO POTREBUJEŠ DODATNO POMOČ</p><h2>Če je stiska nujna ali prehuda</h2>
+<p>Psihoterapija ni nadomestilo za nujno medicinsko ali psihiatrično pomoč. Če si ti ali kdo drug v neposredni nevarnosti, pokliči 112 oziroma poišči najbližjo urgentno pomoč.</p></div>
+<div class="row g-4">
+<div class="col-md-6"><div class="support-panel"><h3>Viri pomoči v Sloveniji</h3><ul>
+<li><i class="bi bi-telephone"></i><strong>112</strong> – nujna medicinska pomoč v neposredni nevarnosti.</li>
+<li><i class="bi bi-telephone"></i><strong>116 123</strong> – Zaupni telefon Samarijan in Sopotnik, 24 ur na dan.</li>
+<li><i class="bi bi-telephone"></i><strong>01 520 99 00</strong> – Klic v duševni stiski, vsak dan med 19. in 7. uro.</li>
+<li><i class="bi bi-telephone"></i><strong>116 111</strong> – TOM telefon za otroke in mladostnike.</li>
+</ul></div></div>
+<div class="col-md-6"><div class="support-panel"><h3>Kam se lahko še obrneš?</h3><ul>
+<li><i class="bi bi-check2"></i>Na svojega osebnega zdravnika.</li>
+<li><i class="bi bi-check2"></i>V najbližji center za duševno zdravje odraslih ali otrok in mladostnikov.</li>
+<li><i class="bi bi-check2"></i>Ob nasilju v družini na policijo ali pristojni center za socialno delo; v neposredni nevarnosti pokliči 113 ali 112.</li>
+</ul><p class="small mt-3 mb-0">Če potrebuješ nujno pomoč, ne čakaj na termin svetovanja ali psihoterapije.</p></div></div>
+</div></div></section>
 
-        <ul class="col-md-4">
-          <h3>Društvo SOS telefon za ženske in otroke - žrtve nasilja</h3>
-          <li>
-            <i class="bi bi-telephone-fill"></i>Brezplačni SOS telefon,
-            24ur/dan: 080 11 55.
-          </li>
-          <li>
-            <i class="bi bi-asterisk"></i>
-            SOS zatočišče: 24 ur/dan: 080 11 55. Obe varni hiši delujeta in
-            sprejemata ženske in otroke – žrtve nasilja.
-          </li>
-          <li>
-            <i class="bi bi-asterisk"></i>
-            SOS osebno svetovanje: vsak delavnik od 9. do 15. ure: 031 699 333
-            (imajo tudi možnost pogovora s psihoterapevtko).
-          </li>
-        </ul>
-      </div>
-    </div>
-    <footer>
-      <div class="contact">
-        <p class="bi bi-geo-alt-fill" id="geotag">Novo mesto & Online</p>
-        <hr />
-        <p class="text mt-3">KONTAKTIRAŠ NAS LAHKO NA:</p>
-        <p class="bi-envelope-at-fill">
-          <a href="mailto:psiholistica.info@gmail.com"
-            >Psiholistica.info@gmail.com</a
-          >
-        </p>
-        <div class="facebook">
-          <span class="bi-facebook"></span>
-          <a href="https://www.facebook.com/psiholisticaa/" target="_blank"
-            >Psiholistica</a
-          >
-        </div>
-        <div class="instagram">
-          <span class="bi bi-instagram"></span>
-          <a
-            href="https://www.instagram.com/psiholisticaa/?igsh=MTVkZ2JydTlwaHh2Mw%3D%3D"
-            target="_blank"
-            >Psiholisticaa</a
-          >
-        </div>
-      </div>
-      <div class="rights">
-        <p>
-          © 2024 Psiholistica. All Rights Reserved. Spletno stran izdelala:
-          Tjaša Slak
-        </p>
-      </div>
-      <script
-        src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
-        integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"
-        crossorigin="anonymous"
-      >
-        function toggleNavbar() {
-          var navbarLinks = document.getElementById("navbarLinks");
-          navbarLinks.style.display =
-            navbarLinks.style.display === "block" ? "none" : "block";
-        }
-      </script>
-    </footer>
-  </body>
-</html>
+<section class="areas-cta"><div class="container cta-inner"><div>
+<p class="eyebrow">NI TI TREBA VSEGA RAZREŠITI SAM/A</p><h2>Včasih je dovolj, da narediš prvi korak.</h2><p>Če čutiš, da bi ti pogovor koristil, nam lahko pišeš.</p>
+</div><a class="btn btn-light-rose btn-lg" href="mailto:psiholistica.info@gmail.com">Stopi v stik <i class="bi bi-arrow-up-right"></i></a></div></section>
+</main>
+
+<footer class="site-footer"><div class="container footer-main">
+<div class="footer-brand"><img src="img/logo.png" alt="Psiholistica" class="footer-logo"></div>
+<div class="footer-contact"><h2>Ostanimo v stiku</h2><p><i class="bi bi-geo-alt"></i> Novo mesto in online</p>
+<p><i class="bi bi-envelope"></i> <a href="mailto:psiholistica.info@gmail.com">psiholistica.info@gmail.com</a></p>
+<div class="social-links"><a href="https://www.facebook.com/psiholisticaa/" target="_blank" rel="noopener"><i class="bi bi-facebook"></i> Facebook</a>
+<a href="https://www.instagram.com/psiholisticaa/" target="_blank" rel="noopener"><i class="bi bi-instagram"></i> Instagram</a></div></div>
+<div class="footer-nav"><h2>Razišči</h2><a href="o-nama.html">O nas</a><a href="področja-dela.html">Področja dela</a><a href="cenik.html">Cenik</a></div>
+</div><div class="footer-bottom"><p>© 2026 Psiholistica. All rights reserved. Spletno stran izdelala Tjaša Slak</p></div></footer>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body></html>

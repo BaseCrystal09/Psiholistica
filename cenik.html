@@ -1,225 +1,362 @@
-<!DOCTYPE html>
-<html lang="en">
+<!doctype html>
+<html lang="sl">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <link rel="stylesheet" href="src/cenik.css" />
+    <meta
+      name="description"
+      content="Preveri cene psihoterapije pri Psiholistici. Na voljo so prvi posvet, individualna in partnerska terapija v Novem mestu ali online."
+    />
+    <title>Cenik | Psiholistica</title>
+
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Dosis:wght@200..800&display=swap"
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600&display=swap"
       rel="stylesheet"
     />
-    <link
-      rel="stylesheet"
-      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"
-    />
+
     <link
       href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
       rel="stylesheet"
-      integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH"
-      crossorigin="anonymous"
     />
-
-    <title>Cenik | Psiholistica</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="src/cenik.css" />
   </head>
-  <body>
-    <header>
-      <div class="fixed-header">
-        <span class="bi bi-geo-alt-fill"> Novo mesto & Online</span>
-        <span class="bi bi-envelope-at-fill"
-          ><a href="mailto:psiholistica.info@gmail.com">
-            psiholistica.info@gmail.com</a
-          ></span
-        >
-      </div>
-      <div class="menu">
-      <img
-            src="img/logo.png"
-            alt="psiholistica logo"
-            id="logo"
-            width="200px"
-          />
 
-        <nav class="navbar navbar-expand-lg bg-body-tertiary" id="navbar">
-          <div class="container-fluid">
-            <button
-              class="navbar-toggler"
-              type="button"
-              data-bs-toggle="collapse"
-              data-bs-target="#navbarNav"
-              aria-controls="navbarNav"
-              aria-expanded="false"
-              aria-label="Toggle navigation"
-            >
-              <span class="bi bi-list" id="toggler-icon"></span>
-            </button>
-            <div class="collapse navbar-collapse" id="navbarNav">
-              <ul class="navbar-nav">
-                <li class="nav-item">
-                  <a class="nav-link" aria-current="page" href="/index.html"
-                    >Domov</a
-                  >
+  <body>
+    <!-- ZGORNJA VRSTICA -->
+
+    <div class="topline">
+      <div class="container top-line-inner">
+        <span><i class="bi bi-geo-alt"></i> Novo mesto in online</span>
+        <a href="mailto:psiholistica.info@gmail.com">
+          <i class="bi bi-envelope"></i>
+          psiholistica.info@gmail.com
+        </a>
+      </div>
+    </div>
+
+    <!-- NAVIGACIJA -->
+
+    <header class="site-header">
+      <nav class="navbar navbar-expand-lg">
+        <div class="container nav-wrap">
+          <a
+            class="navbar-brand"
+            href="index.html"
+            aria-label="Psiholistica – domov"
+          >
+            <img class="brand-logo" src="img/logo.png" alt="Psiholistica" />
+          </a>
+
+          <button
+            class="navbar-toggler"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#mainNav"
+            aria-controls="mainNav"
+            aria-expanded="false"
+            aria-label="Odpri navigacijo"
+          >
+            <span class="bi bi-list"></span>
+          </button>
+
+          <div
+            class="collapse navbar-collapse justify-content-end"
+            id="mainNav"
+          >
+            <ul class="navbar-nav align-items-lg-center">
+              <li class="nav-item">
+                <a class="nav-link" href="index.html">Domov</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="o-nama.html">O nas</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="področja-dela.html">Področja dela</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link active" aria-current="page" href="cenik.html"
+                  >Cenik</a
+                >
+              </li>
+              <li class="nav-item">
+                <a
+                  class="btn btn-rose"
+                  href="mailto:psiholistica.info@gmail.com"
+                >
+                  Stopi v stik <i class="bi bi-arrow-up-right"></i>
+                </a>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <!-- UVOD -->
+
+      <section class="page-hero">
+        <div class="container">
+          <span class="section-label">Psiholistica · Cenik</span>
+
+          <h1>Prostor za spremembe se začne s prvim korakom.</h1>
+
+          <p>
+            Spodaj najdeš pregled oblik srečanj in njihovih cen. Če nisi
+            prepričan/a, katera možnost bi bila zate najprimernejša, se lahko o
+            tem pogovorimo že na prvem posvetu.
+          </p>
+        </div>
+      </section>
+
+      <!-- CENOVNE KARTICE -->
+
+      <section class="price-section">
+        <div class="container">
+          <div class="section-heading">
+            <span class="section-label">Oblike srečanj</span>
+            <h2>Izberi prostor za pogovor</h2>
+            <p>
+              Vsako srečanje je prilagojeno posamezniku oziroma odnosu in temam,
+              ki jih prinese s seboj.
+            </p>
+          </div>
+
+          <div class="price-grid">
+            <!-- PRVI POSVET -->
+
+            <article class="price-card">
+              <div class="price-number">01 · UVODNO SREČANJE</div>
+
+              <h2>Prvi posvet</h2>
+
+              <div class="price">
+                <strong>30 €</strong>
+                <span>/ 30 minut</span>
+              </div>
+
+              <ul>
+                <li>
+                  Prvo srečanje je namenjeno spoznavanju klienta in terapevta
+                  ter poteka v varnem okolju, kjer lahko klient izrazi občutke
+                  in misli, zaradi katerih je prišel na terapijo.
                 </li>
-                <li class="nav-item">
-                  <a class="nav-link" href="o-nas.html">O nas</a>
+                <li>
+                  Oba lahko na ta način ocenita, ali jima način sodelovanja
+                  ustreza.
                 </li>
-                <li class="nav-item">
-                  <a class="nav-link" href="področja-dela.html"
-                    >Področja dela</a
-                  >
-                </li>
-                <li class="nav-item active">
-                  <a class="nav-link" href="cenik.html">Cenik</a>
-                </li>
-                <li class="nav-item">
-                  <a class="nav-link" href="blog-in-progress.html">Blog</a>
+                <li>
+                  Ob dogovoru o nadaljevanju se pogovorimo o ciljih, poteku
+                  terapije in pogostosti srečanj. Izhajamo iz želja, potreb in
+                  življenjskih izzivov klienta.
                 </li>
               </ul>
-            </div>
+
+              <div class="card-bottom">
+                <a
+                  class="btn-rose"
+                  href="mailto:psiholistica.info@gmail.com?subject=Prvi%20posvet"
+                >
+                  Dogovori se za termin
+                  <i class="bi bi-arrow-up-right"></i>
+                </a>
+              </div>
+            </article>
+
+            <!-- INDIVIDUALNA TERAPIJA -->
+
+            <article class="price-card featured">
+              <div class="price-number">02 · INDIVIDUALNO DELO</div>
+
+              <h2>Individualna terapija</h2>
+
+              <div class="price">
+                <strong>60 €</strong>
+                <span>/ 50 minut</span>
+              </div>
+
+              <ul>
+                <li>
+                  Srečanja trajajo 50 minut in običajno potekajo enkrat tedensko
+                  oziroma po dogovoru s klientom.
+                </li>
+                <li>
+                  V varnem okolju lahko raziskuješ svoje vzorce vedenja, misli
+                  in čustva ter razvijaš bolj ustrezne načine mišljenja in
+                  delovanja.
+                </li>
+                <li>
+                  Skupaj s terapevtom lahko oblikuješ strategije in veščine za
+                  soočanje z življenjskimi izzivi ter krepiš notranje vire moči.
+                </li>
+                <li>
+                  V procesu raziskuješ tudi svoje potenciale in vrednote za bolj
+                  smiselno in zadovoljno življenje.
+                </li>
+              </ul>
+
+              <div class="card-bottom">
+                <a
+                  class="btn-rose"
+                  href="mailto:psiholistica.info@gmail.com?subject=Individualna%20terapija"
+                >
+                  Dogovori se za termin
+                  <i class="bi bi-arrow-up-right"></i>
+                </a>
+              </div>
+            </article>
+
+            <!-- PARTNERSKA TERAPIJA -->
+
+            <article class="price-card">
+              <div class="price-number">03 · DELO NA ODNOSU</div>
+
+              <h2>Partnerska terapija</h2>
+
+              <div class="price">
+                <strong>100 €</strong>
+                <span>/ 90 minut</span>
+              </div>
+
+              <ul>
+                <li>
+                  Partnerska terapija je namenjena izboljšanju komunikacije,
+                  medsebojnemu razumevanju in raziskovanju vzorcev, ki vplivajo
+                  na odnos.
+                </li>
+                <li>
+                  Ne vključuje le romantičnih partnerstev. Namenjena je lahko
+                  tudi odnosu med prijateljema, otrokom in staršem ali drugim
+                  dvema osebama, ki želita bolje razumeti svoj odnos.
+                </li>
+              </ul>
+
+              <div class="card-bottom">
+                <a
+                  class="btn-rose"
+                  href="mailto:psiholistica.info@gmail.com?subject=Partnerska%20terapija"
+                >
+                  Dogovori se za termin
+                  <i class="bi bi-arrow-up-right"></i>
+                </a>
+              </div>
+            </article>
           </div>
-        </nav>
-      </div>
-    </header>
-    <img src="img/mental-health.png" width="100px" />
-    <h1><strong>Cenik</strong></h1>
 
-    <div class="cenik">
-      <div class="vrsta-th">
-        <h3>Prvi posvet</h3>
-        <h2><strong>30eur</strong>/ 30 minut</h2>
-        <ul>
-          <li>
-            Prvo srečanje je namenjeno spoznavanju klienta in terapevta ter
-            poteka v varnem okolju, kjer lahko klient izrazi svoje občutke in
-            misli, zaradi katerih je prišel na terapijo. Tako klient kot tudi
-            terapevt lahko na ta način ugotovita, ali sta kompatibilna.
-          </li>
-          <li>
-            Po skupnem dogovoru o nadaljevanju terapije, se postavijo cilji ter
-            se dogovori o samem poteku terapije in frekventnosti obravnav. Pri
-            postavljanju ciljev se izhaja iz želja, potreb in življenjskih
-            izzivov klienta.
-          </li>
-        </ul>
-        <a
-          href="mailto:psiholistica.info@gmail.com?subject=Prvi posvet"
-          class="zagotovi-termin"
-          >Zagotovi si termin</a
-        >
-      </div>
-      <div class="vrsta-th">
-        <h3 class="">Individualna terapija</h3>
-        <h2><strong>60eur</strong>/ 50 minut</h2>
-        <ul>
-          <li>
-            Individualna terapija traja 50 minut ter navadno poteka 1x tedensko
-            oziroma po dogovoru z klientom.
-          </li>
-          <li>
-            Skozi terapevtski proces lahko klient v varnem okolju raziskuje
-            svoje vzorce vedenja, misli in čustva ter razvije bolj ustrezne
-            načine mišljenja in delovanja. Klient skupaj s terapevtom razvije
-            strategije in veščine, ki mu lahko pomagajo pri soočanju z
-            življenjskimi izzivi in okrepijo notranje vire moči.
-          </li>
-          <li>
-            Tekom terapije klient odkriva svoje notranje potenciale in vrednote
-            za doseganje bolj smiselnega in zadovoljnega življenja.
-          </li>
-        </ul>
-        <a
-          href="mailto:psiholistica.info@gmail.com?subject=Individualna terapija"
-          class="zagotovi-termin"
-          >Zagotovi si termin</a
-        >
-      </div>
-      <div class="vrsta-th">
-        <h3>Partnerska terapija</h3>
-        <h2><strong>100eur</strong>/ 90 minut</h2>
-        <ul>
-          <li>
-            Partnerska terapija je oblika terapevtskega procesa, ki je namenjena
-            izboljšanju komunikacije med dvema osebama, medsebojnemu razumevanju
-            ter razumevanju, kako lahko medsebojne interakcije vplivajo na odnos
-          </li>
-          <li>
-            Pod ime partnerska terapija pa ne sodijo samo romantična
-            partnerstva, temveč gre lahko tudi za "partnerstva" med prijatelji,
-            za odnos otrok-starš ali drugo vrsto odnosa, kjer sta prisotni dve
-            osebi.
-          </li>
-        </ul>
-        <a
-          href="mailto:psiholistica.info@gmail.com?subject=Partnerska terapija"
-          class="zagotovi-termin"
-          >Zagotovi si termin</a
-        >
-      </div>
-    </div>
-    <div class="duration">
-      <h2>Koliko časa traja terapevtski proces?</h2>
-      <p>
-        Trajanje psihoterapevtskega procesa je odvisno od več dejavnikov,
-        vključno s specifičnimi potrebami in cilji posameznika ter narave in
-        resnosti njihovih težav. <br />Ni univerzalnega odgovora, saj se lahko
-        psihoterapija izvaja tako v krajšem časovnem obdobju (npr. nekaj tednov
-        ali nekaj mesecev) kot tudi v daljšem obdobju (npr. nekaj let).
-        <br /><br />Trajanje psihoterapije je odvisno tudi od posameznikove
-        odzivnosti na terapijo, njihovega sodelovanja in kontinuitete
-        terapevtskega procesa. Nekateri ljudje dosežejo cilje in dosegajo
-        pozitivne spremembe v krajšem času, medtem ko drugim morda vzame več
-        časa. <br /><br />Pomembno je tudi opozoriti, da je psihoterapija lahko
-        tako kratkotrajna kot dolgotrajna, vendar je cilj vedno doseči želeno
-        olajšanje, spremembe ali razvoj pri posamezniku. Trajanje
-        psihoterapevtskega procesa je nekaj, o čemer se terapevt in klient
-        pogovorita na začetku terapije in skozi njen potek. Skupaj določijo
-        cilje terapije in načrtujejo časovni okvir glede na potrebe posameznika.
-      </p>
-    </div>
-
-    <footer>
-      <div class="contact">
-        <p class="bi bi-geo-alt-fill" id="geotag">Novo mesto & Online</p>
-        <hr />
-        <p class="text">KONTAKTIRAŠ NAS LAHKO NA:</p>
-        <p class="bi-envelope-at-fill">
-          <a href="mailto:psiholistica.info@gmail.com"
-            >Psiholistica.info@gmail.com</a
-          >
-        </p>
-        <div class="facebook">
-          <span class="bi-facebook"></span>
-          <a href="https://www.facebook.com/psiholisticaa/" target="_blank"
-            >Psiholistica</a
-          >
+          <p class="price-note">
+            Za vprašanja glede poteka srečanj, online izvedbe ali izbire
+            ustrezne oblike podpore nam lahko pišeš na
+            <a href="mailto:psiholistica.info@gmail.com"
+              >psiholistica.info@gmail.com</a
+            >.
+          </p>
         </div>
-        <div class="instagram">
-          <span class="bi bi-instagram"></span>
+      </section>
+
+      <!-- TRAJANJE TERAPIJE -->
+
+      <section class="duration-section">
+        <div class="duration-inner">
+          <span class="section-label text-center">Terapevtski proces</span>
+
+          <h2>Koliko časa traja terapija?</h2>
+
+          <p>
+            Trajanje psihoterapevtskega procesa je odvisno od več dejavnikov,
+            med drugim od potreb in ciljev posameznika ter narave in zahtevnosti
+            stisk, s katerimi se sooča. Zato ni enotnega časovnega okvira, ki bi
+            veljal za vse.
+          </p>
+
+          <p>
+            Psihoterapija lahko poteka krajše obdobje, na primer nekaj tednov
+            ali mesecev, lahko pa tudi dalj časa. Na trajanje vplivajo
+            posameznikove potrebe, odzivnost na terapijo, sodelovanje in
+            kontinuiteta srečanj.
+          </p>
+
+          <p>
+            O ciljih in pričakovanjih se klient in terapevt pogovorita na
+            začetku ter jih po potrebi sproti prilagajata. Časovni okvir tako
+            oblikujeta skupaj, glede na potek procesa in posameznikove potrebe.
+          </p>
+        </div>
+      </section>
+
+      <!-- ZAKLJUČNI POZIV -->
+
+      <section class="closing-cta">
+        <div class="container">
+          <span class="section-label">Prvi korak</span>
+
+          <h2>Ni ti treba imeti vseh odgovorov.</h2>
+
+          <p>
+            Dovolj je, da začneš s pogovorom. Za vprašanja ali dogovor za prvi
+            posvet nam lahko pišeš.
+          </p>
+
           <a
-            href="https://www.instagram.com/psiholisticaa/?igsh=MTVkZ2JydTlwaHh2Mw%3D%3D"
-            target="_blank"
-            >Psiholisticaa</a
+            class="cta-link"
+            href="mailto:psiholistica.info@gmail.com?subject=Prvi%20posvet"
           >
+            Piši nam
+            <i class="bi bi-arrow-right"></i>
+          </a>
+        </div>
+      </section>
+    </main>
+
+    <!-- NOGA -->
+
+    <footer class="site-footer">
+      <div class="container footer-main">
+        <div class="footer-brand">
+          <img src="img/logo.png" alt="Psiholistica" class="footer-logo" />
+        </div>
+
+        <div class="footer-contact">
+          <h2>Ostanimo v stiku</h2>
+          <p><i class="bi bi-geo-alt"></i> Novo mesto in online</p>
+          <p>
+            <i class="bi bi-envelope"></i>
+            <a href="mailto:psiholistica.info@gmail.com">
+              psiholistica.info@gmail.com
+            </a>
+          </p>
+
+          <div class="social-links">
+            <a href="https://www.facebook.com/psiholisticaa/" target="_blank">
+              <i class="bi bi-facebook"></i> Facebook
+            </a>
+            <a href="https://www.instagram.com/psiholisticaa/" target="_blank">
+              <i class="bi bi-instagram"></i> Instagram
+            </a>
+          </div>
+        </div>
+
+        <div class="footer-nav">
+          <h2>Razišči</h2>
+          <a href="o-nas.html">O nas</a>
+          <a href="področja-dela.html">Področja dela</a>
+          <a href="cenik.html">Cenik</a>
         </div>
       </div>
-      <div class="rights">
+
+      <div class="footer-bottom">
         <p>
-          © 2024 Psiholistica. All Rights Reserved. Spletno stran izdelala:
-          Tjaša Slak
+          © 2026 Psiholistica. All rights reserved. Spletno stran izdelala Tjaša
+          Slak
         </p>
       </div>
-      <script
-        src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
-        integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"
-        crossorigin="anonymous"
-      >
-        function toggleNavbar() {
-          var navbarLinks = document.getElementById("navbarLinks");
-          navbarLinks.style.display =
-            navbarLinks.style.display === "block" ? "none" : "block";
-        }
-      </script>
     </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
   </body>
 </html>

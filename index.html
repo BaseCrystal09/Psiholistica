@@ -1,232 +1,332 @@
-<!DOCTYPE html>
-<html lang="en">
+<!doctype html>
+<html lang="sl">
   <head>
-    <meta charset="UTF-8" />
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta
       name="description"
-      content="Psiholistica se ukvarja z psihoterapijo in psihološkim svetovanjem v Novem mestu kot tudi preko spleta.  "
+      content="Psiholistica ponuja psihološko svetovanje in psihoterapijo v Novem mestu ter preko spleta. Psihoterapija Novo mesto. Logoterapija Novo mesto. Psihološka pomoč Novo mesto. Depresija. Iskanje smisla."
     />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <link rel="stylesheet" href="src/style.css" />
+    <title>Psiholistica | Psihološko svetovanje in psihoterapija</title>
+
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Dosis:wght@200..800&display=swap"
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600&display=swap"
       rel="stylesheet"
     />
-    <link
-      rel="stylesheet"
-      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"
-    />
+
     <link
       href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
       rel="stylesheet"
-      integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH"
-      crossorigin="anonymous"
     />
-
-    <title>Psiholistica | Psihološko svetovanje in psihoterapija</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="src/style.css" />
   </head>
-  <body>
-    <header>
-      <div class="fixed-header">
-        <span class="bi bi-geo-alt-fill"> Novo mesto & Online</span>
-        <span class="bi bi-envelope-at-fill"
-          ><a href="mailto:psiholistica.info@gmail.com">
-            psiholistica.info@gmail.com</a
-          ></span
-        >
-      </div>
-      <div class="menu">
-        <img
-          src="img/logo.png"
-          alt="psiholistica logo"
-          id="logo"
-          width="200px"
-        />
 
-        <nav class="navbar navbar-expand-lg bg-body-tertiary" id="navbar">
-          <div class="container-fluid">
-            <button
-              class="navbar-toggler"
-              type="button"
-              data-bs-toggle="collapse"
-              data-bs-target="#navbarNav"
-              aria-controls="navbarNav"
-              aria-expanded="false"
-              aria-label="Toggle navigation"
-            >
-              <span class="bi bi-list" id="toggler-icon"></span>
-            </button>
-            <div class="collapse navbar-collapse" id="navbarNav">
-              <ul class="navbar-nav">
-                <li class="nav-item">
-                  <a
-                    class="nav-link active"
-                    aria-current="page"
-                    href="index.html"
-                    >Domov</a
-                  >
-                </li>
-                <li class="nav-item">
-                  <a class="nav-link" href="o-nas.html">O nas</a>
-                </li>
-                <li class="nav-item">
-                  <a class="nav-link" href="področja-dela.html"
-                    >Področja dela</a
-                  >
-                </li>
-                <li class="nav-item">
-                  <a class="nav-link" href="cenik.html">Cenik</a>
-                </li>
-                <li class="nav-item">
-                  <a class="nav-link" href="blog-in-progress.html">Blog</a>
-                </li>
-              </ul>
+  <body>
+    <div class="topline">
+      <div class="container top-line-inner">
+        <span><i class="bi bi-geo-alt"></i> Novo mesto in online</span>
+        <a href="mailto:psiholistica.info@gmail.com">
+          <i class="bi bi-envelope"></i> psiholistica.info@gmail.com
+        </a>
+      </div>
+    </div>
+    <!--navbar-->
+    <header class="site-header">
+      <nav class="navbar navbar-expand-lg">
+        <div class="container nav-wrap">
+          <a class="navbar-brand" href="index.html">
+            <img
+              src="img/logo.png"
+              alt="Psiholistic, psihološko svetovanje in psihoterapija Novo mesto."
+              class="brand-logo"
+            />
+          </a>
+
+          <button
+            class="navbar-toggler"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#mainNav"
+            aria-controls="mainNav"
+            aria-expanded="false"
+            aria-label="Odpri navigacijo"
+          >
+            <span class="navbar-toggler-icon"></span>
+          </button>
+
+          <div class="collapse navbar-collapse" id="mainNav">
+            <ul class="navbar-nav ms-auto align-items-lg-center">
+              <li class="nav-item">
+                <a class="nav-link active" href="index.html">Domov</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="o-nama.html">O nas</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="področja-dela.html">Področja dela</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="cenik.html">Cenik</a>
+              </li>
+              <li class="nav-item nav-contact">
+                <a
+                  class="btn btn-rose"
+                  href="mailto:psiholistica.info@gmail.com"
+                >
+                  Stopi v stik <i class="bi bi-arrow-up-right"></i>
+                </a>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <!-- UVOD -->
+      <section class="hero-section">
+        <div class="hero-orb orb-one"></div>
+        <div class="hero-orb orb-two"></div>
+
+        <div class="container hero-grid">
+          <div class="hero-copy">
+            <p class="eyebrow"><span></span> PROSTOR ZA TEBE</p>
+
+            <h1>
+              Včasih je prvi korak ta, da si
+              <em>dovolimo</em> ustaviti.
+            </h1>
+
+            <p class="hero-lead">
+              Ko postane vsega preveč, ni treba, da vse razrešiš sam/a.
+              Psihološko svetovanje in psihoterapija sta lahko prostor, kjer se
+              ustaviš, razumeš, kaj se dogaja v tebi in poiščeš svojo pot
+              naprej.
+            </p>
+
+            <div class="hero-actions">
+              <a
+                class="btn btn-rose btn-lg"
+                href="mailto:psiholistica.info@gmail.com"
+              >
+                Dogovorimo se za pogovor <i class="bi bi-arrow-up-right"></i>
+              </a>
+
+              <a class="text-link" href="področja-dela.html">
+                Razišči področja dela <i class="bi bi-arrow-right"></i>
+              </a>
+            </div>
+
+            <div class="hero-note">
+              <i class="bi bi-heart"></i>
+              <span>V tvojem tempu. Brez obsojanja.</span>
             </div>
           </div>
-        </nav>
-      </div>
-    </header>
-    <div class="head-page">
-      <h1 class="quote">
-        "Človeku lahko vzamejo vse, razen temeljne človeške svoboščine,<strong>
-          da v vseh okoliščinah</strong
-        >
-        izbere <strong> svoj odnos </strong> do njih, da sprejme lastno pot"
-      </h1>
-      <p id="author">~Viktor E. Frankl</p>
-      <img src="img/mental-health (1).png" width="100px" />
-    </div>
-    <div class="podrocja">
-      <div class="middle-section col-4">
-        <i class="bi bi-people"></i>
-        <h2>Partnerska terapija</h2>
-      </div>
-      <div class="middle-section col-4">
-        <i class="bi bi-person-arms-up"></i>
-        <h2>Individualna terapija</h2>
-      </div>
-      <div class="middle-section col-4">
-        <i class="bi bi-house"></i>
-        <h2>Online terapije in v živo</h2>
-      </div>
-    </div>
-    <div class="main-page">
-      <div class="row">
-        <div class="col-md-6">
-          <img class="img-fluid rounded" src="img/Psihoterapija1.png" />
-        </div>
-        <div class="col-md-6">
-          <div class="main-text">
-            <h2>KAJ JE PSIHOTERAPIJA?</h2>
-            <p>
-              Psihoterapija je oblika terapevtskega procesa, ki nudi pomoč in
-              podporo pri premagovanju ob soočanju z duševnimi težavami,
-              čustvenimi stiskami, psihičnimi motnjami, pri posttravmatski
-              stresni motnji ipd..<br />
-              Cilj psihoterapije je izboljšati čustveno blaginjo, pomagati
-              razreševati čustvene težave ter spodbujati osebnostno rast in
-              razvoj. Psihoterapija temelji na sodelovanju med terapevtom in
-              klientom ter se izvaja v varnem in zaupnem okolju. Terapevt pomaga
-              klientu raziskovati in razumeti svoje misli, čustva, vedenjske
-              vzorce in medosebne odnose.
-              <br />Skozi terapevtski proces se klient nauči razvijati boljše
-              prilagoditvene strategije, reševati težave, izboljšati
-              samospoštovanje ter razvijati veščine obvladovanja stresa in
-              soočanja s težkimi situacijami.
-            </p>
-          </div>
-        </div>
-      </div>
-      <div class="row">
-        <div class="col-md-6">
-          <div class="main-text">
-            <h2>KAJ JE LOGOTERAPIJA?</h2>
-            <p>
-              Tako kot vsak pristop, ima tudi logoterapija nekaj svojih
-              posebnosti:<br />
-              <strong>Poudarek na iskanju smisla:</strong> Logoterapija se
-              osredotoča na iskanje smisla in pomena v življenju kot ključno
-              sredstvo za doseganje duševnega blagostanja.<br />
-              <strong>Vključevanje in raziskovanje odgovornosti: </strong>
-              poudarja odgovornost posameznika za svoje življenje. S
-              sprejemanjem odgovornosti se posameznik počuti bolj močnega in
-              sposobnega vplivati na svojo usodo.<br />
-              <strong>Osredotočenost na sedanjost in prihodnost:</strong>
-              Znotraj terapije se osredotoča na trenutno stanje in prihodnje
-              usmerjene cilje. <br />
-              <stong>Uporaba paradoksalne namere:</stong> V logoterapiji se
-              včasih uporablja paradoksalna namera, kar pomeni, da se klient
-              spodbuja k zavestnemu poskusu, da doseže nasprotni rezultat
-              tistemu, kar želi doseči.<br />
-              <strong>Poudarek na eksistencialni dimenziji:</strong>
-              Logoterapija vključuje eksistencialne vidike človeškega življenja,
-              kot so svoboda, izbira, smrt in trpljenje. <br />
-              <strong>Poudarek na klientovi edinstvenosti:</strong> V
-              logoterapiji se klient obravnava kot edinstvena osebnost z
-              lastnimi vrednotami, cilji in potenciali.
-            </p>
-          </div>
-        </div>
-        <div class="col-md-6">
-          <img class="img-fluid rounded" src="img/psihoterapija.png" />
-        </div>
-      </div>
-    </div>
 
-    <footer>
-      <div class="contact">
-        <p class="bi bi-geo-alt-fill" id="geotag">Novo mesto & Online</p>
-        <hr />
-        <p class="text mt-3">KONTAKTIRAŠ NAS LAHKO NA:</p>
-        <p class="bi-envelope-at-fill">
-          <a href="mailto:psiholistica.info@gmail.com">
-            psiholistica.info@gmail.com</a
-          >
-        </p>
-        <div class="facebook">
-          <span class="bi-facebook"></span>
-          <a href="https://www.facebook.com/psiholisticaa/" target="_blank"
-            >Psiholistica</a
-          >
+          <div class="hero-art">
+            <div class="art-frame">
+              <img
+                src="img/ustavi-se.png"
+                alt="Ilustracija, ki ponazarja skrb za duševno zdravje. Psiholistica, Novo mesto. Skrb za duševno zdravje. Narejeno z AI."
+                class="hero-illustration"
+              />
+            </div>
+
+            <div class="floating-note">
+              <span class="note-mark">“</span>
+              <span>Majhni koraki<br />so še vedno koraki.</span>
+            </div>
+          </div>
         </div>
-        <div class="instagram">
-          <span class="bi bi-instagram"></span>
+      </section>
+
+      <!-- PODROČJA DELA -->
+      <section class="service-strip">
+        <div class="container service-grid">
+          <a class="service-item" href="področja-dela.html">
+            <span class="service-icon"><i class="bi bi-person"></i></span>
+            <span>
+              <strong>Individualna terapija</strong>
+              <small>Prostor za tvoje doživljanje</small>
+            </span>
+            <i class="bi bi-arrow-up-right service-arrow"></i>
+          </a>
+
+          <a class="service-item" href="področja-dela.html">
+            <span class="service-icon"><i class="bi bi-people"></i></span>
+            <span>
+              <strong>Partnerska terapija</strong>
+              <small>Za boljše razumevanje odnosa</small>
+            </span>
+            <i class="bi bi-arrow-up-right service-arrow"></i>
+          </a>
+
+          <a class="service-item" href="področja-dela.html">
+            <span class="service-icon"><i class="bi bi-camera-video"></i></span>
+            <span>
+              <strong>V živo ali online</strong>
+              <small>Izberi obliko, ki ti ustreza</small>
+            </span>
+            <i class="bi bi-arrow-up-right service-arrow"></i>
+          </a>
+        </div>
+      </section>
+
+      <!-- O PSIHOTERAPIJI -->
+      <section class="intro-section section-space">
+        <div class="container split-layout">
+          <div class="image-side">
+            <div class="image-backdrop"></div>
+
+            <img
+              src="img/Psihoterapija1.png"
+              alt="Prostor za pogovor in razumevanje. Psiholistica - psiholistica Novo mesto in online."
+              class="intro-image"
+            />
+
+            <div class="image-tag">
+              <i class="bi bi-flower1"></i>
+              Prostor, kjer si slišan/a.
+            </div>
+          </div>
+
+          <div class="section-copy">
+            <p class="eyebrow">KAKO TI LAHKO POMAGAMO</p>
+
+            <h2>Ni ti treba imeti vseh odgovorov, da začneš.</h2>
+
+            <p>
+              Včasih se znajdemo v obdobju, ko nas preplavljajo čustva, se
+              ponavljajo isti vzorci ali pa preprosto ne vemo več, kako naprej.
+              Pogovor je lahko prvi korak k boljšemu razumevanju sebe in svojih
+              odnosov.
+            </p>
+
+            <p>
+              Psihoterapija je proces sodelovanja, v katerem lahko raziskuješ
+              svoje misli, čustva in izkušnje v varnem, spoštljivem in zaupnem
+              okolju.
+            </p>
+
+            <a class="text-link" href="področja-dela.html">
+              Več o področjih dela <i class="bi bi-arrow-right"></i>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- LOGOTERAPIJA -->
+      <section class="meaning-section section-space">
+        <div class="container meaning-grid">
+          <div class="meaning-copy">
+            <p class="eyebrow">ISKANJE SMISLA</p>
+
+            <h2>Včasih se pot začne z vprašanjem, ne z odgovorom.</h2>
+
+            <p>
+              Logoterapija poudarja človekovo iskanje smisla, odgovornost
+              posameznika za svoje življenje in klienta obravnava kot edinstveno
+              osebnost z lastnimi vrednotami, cilji in potenciali. Osredotoča se
+              na trenuno stanje in cilje, ki so dosegljivi v bližnji in daljni
+              prihodnosti.
+            </p>
+
+            <a class="text-link" href="o-nama.html">
+              Spoznaj Psiholistico <i class="bi bi-arrow-right"></i>
+            </a>
+          </div>
+
+          <div class="meaning-visual">
+            <img
+              src="img/psihoterapija.png"
+              alt="Psihoterapija, pomoč in osebna rast. Psiholistica - psihoterapija in psihološko svetovanje Novo mesto in online. Narejeno z UI."
+            />
+
+            <div class="meaning-quote">
+              »Odločitve, ne okoliščine, določajo, kdo je človek.« <br />
+              - V. Frankl.
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- KONTAKTNI POZIV -->
+      <section class="closing-cta">
+        <div class="container cta-inner">
+          <div>
+            <p class="eyebrow">NI TREBA, DA GREŠ ČEZ VSE SAM/A</p>
+
+            <h2>Če čutiš, da bi ti pogovor koristil, smo tukaj.</h2>
+
+            <p>
+              Piši nam in skupaj lahko preverimo, kaj bi bil primeren naslednji
+              korak.
+            </p>
+          </div>
+
           <a
-            href="https://www.instagram.com/psiholisticaa/?igsh=MTVkZ2JydTlwaHh2Mw%3D%3D"
-            target="_blank"
-            >Psiholisticaa</a
+            class="btn btn-light-rose btn-lg"
+            href="mailto:psiholistica.info@gmail.com"
           >
+            Piši nam <i class="bi bi-arrow-up-right"></i>
+          </a>
+        </div>
+      </section>
+    </main>
+
+    <!-- NOGA -->
+    <footer class="site-footer">
+      <div class="container footer-main">
+        <div class="footer-brand">
+          <img
+            src="img/logo.png"
+            alt="Psiholistica - psihološko svetovanje in psihoterapija Novo mesto in online."
+            class="footer-logo"
+          />
+        </div>
+
+        <div class="footer-contact">
+          <h2>Ostanimo v stiku</h2>
+          <p><i class="bi bi-geo-alt"></i> Novo mesto in online</p>
+          <p>
+            <i class="bi bi-envelope"></i>
+            <a href="mailto:psiholistica.info@gmail.com">
+              psiholistica.info@gmail.com
+            </a>
+          </p>
+
+          <div class="social-links">
+            <a href="https://www.facebook.com/psiholisticaa/" target="_blank">
+              <i class="bi bi-facebook"></i> Facebook
+            </a>
+            <a href="https://www.instagram.com/psiholisticaa/" target="_blank">
+              <i class="bi bi-instagram"></i> Instagram
+            </a>
+          </div>
+        </div>
+
+        <div class="footer-nav">
+          <h2>Razišči</h2>
+          <a href="o-nas.html">O nas</a>
+          <a href="področja-dela.html">Področja dela</a>
+          <a href="cenik.html">Cenik</a>
         </div>
       </div>
-      <div class="rights">
+
+      <div class="footer-bottom">
         <p>
-          © 2024 Psiholistica. All Rights Reserved. Spletno stran izdelala:
-          Tjaša Slak
+          © 2026 Psiholistica. All rights reserved. Spletno stran izdelala Tjaša
+          Slak
         </p>
       </div>
-      <script src="https://unpkg.com/scrollreveal"></script>
-      <script
-        src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
-        integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"
-        crossorigin="anonymous"
-      ></script>
-      <script>
-        function toggleNavbar() {
-          var navbarLinks = document.getElementById("navbarLinks");
-          navbarLinks.style.display =
-            navbarLinks.style.display === "block" ? "none" : "block";
-        }
-
-        ScrollReveal({
-          reset: true,
-          distance: "60px",
-          duration: 2500,
-          delay: 400,
-        });
-        ScrollReveal().reveal(`.head-page,.podrocja`, { delay: 300 });
-      </script>
     </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
   </body>
 </html>
