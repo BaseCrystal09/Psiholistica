@@ -386,9 +386,11 @@ img {
   padding-bottom: 2rem;
 }
 .footer-logo {
+  border-radius: 50%;
   display: block;
-  width: 180px;
+  width: 160px;
   height: auto;
+
   object-fit: contain;
   transform: none;
 }
@@ -594,4 +596,58 @@ i.bi {
     flex: 0 0 auto !important;
     white-space: nowrap;
   }
+}
+/* RESPONSIVE CENIK */
+
+/* Tablice */
+@media (min-width: 768px) and (max-width: 991px) {
+  .price-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+  }
+
+  .price-card:last-child {
+    grid-column: 1 / -1;
+  }
+}
+
+/* Telefoni */
+@media (max-width: 767px) {
+  .price-section {
+    padding: 60px 0;
+  }
+
+  .price-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 22px;
+  }
+
+  .price-card,
+  .price-card.featured {
+    grid-column: auto;
+    width: 100%;
+    min-width: 0;
+    padding: 32px 24px;
+  }
+
+  .price-card h2 {
+    font-size: 25px;
+  }
+
+  .price-number {
+    letter-spacing: 1.5px;
+  }
+
+  .price-card .btn-rose {
+    max-width: 100%;
+    white-space: normal;
+  }
+} /* Okrogel logotip */
+.brand-logo {
+  width: 65px;
+  height: 65px;
+  border-radius: 50%;
+  object-fit: cover;
+  object-position: center;
 }

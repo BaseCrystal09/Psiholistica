@@ -373,11 +373,11 @@ a.btn-rose {
 }
 
 .footer-main {
-    display: grid;
-    grid-template-columns: 1.3fr 1fr .55fr;
-    gap: 3rem;
-    padding-top: 2rem;
-    padding-bottom: 2rem;
+  display: grid;
+  grid-template-columns: 1.3fr 1fr 0.55fr;
+  gap: 3rem;
+  padding-top: 2rem;
+  padding-bottom: 2rem;
 }
 
 .footer-brand {
@@ -386,7 +386,8 @@ a.btn-rose {
 
 .footer-logo {
   display: block;
-  width: 180px;
+  width: 160px;
+  border-radius: 50%;
   max-width: 100%;
   height: auto;
   margin-bottom: 20px;
@@ -582,4 +583,9 @@ i.bi {
   .footer-logo img {
     width: 165px;
   }
+}
+.brand-logo {
+  width: 65px;
+  height: 65px;
+  border-radius: 50%;
 }

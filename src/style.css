@@ -449,6 +449,7 @@ h2 {
   background: #302a2c;
   color: #f8f0ec;
 }
+
 .footer-main {
   display: grid;
   grid-template-columns: 1.3fr 1fr 0.55fr;
@@ -458,7 +459,7 @@ h2 {
 }
 .footer-logo {
   display: block;
-  width: 180px;
+  width: 160px;
   height: auto;
   object-fit: contain;
   transform: none;
@@ -685,4 +686,13 @@ i.bi {
   .footer-brand {
     grid-column: auto;
   }
+}
+/* Okrogel logotip */
+.brand-logo {
+  width: 65px;
+  height: 65px;
+  border-radius: 50%;
+}
+.footer-logo {
+  border-radius: 50%;
 }
